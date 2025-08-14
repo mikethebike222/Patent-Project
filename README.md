@@ -65,8 +65,6 @@ The frontend should start on `http://localhost:5173`
 1. Go to `http://localhost:5173`
 2. Register a new account or login(or just use it)
 3. Start searching patents!
-
-## Missing fields in json patent data files were stored as empty strings so they could be searchable by other fields
  
 ## Tech Stack
 
@@ -75,3 +73,5 @@ The frontend should start on `http://localhost:5173`
 - SQLAlchemy
 - scikit-learn
 - NumPy
+
+## Missing fields in json patent data files were stored as empty strings so they could be searchable by other fields
