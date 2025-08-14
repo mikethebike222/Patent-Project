@@ -4,6 +4,8 @@
     top: 20px;
     right: 20px;
     z-index: 1000;
+    max-width: 18%;
+    width: 18%;
 }
 
 .auth-status-button {
@@ -19,6 +21,8 @@
     box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
     min-width: 120px;
     white-space: nowrap;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .auth-status-button:hover {
@@ -235,18 +239,22 @@
     text-decoration: none;
 }
 
-/* Responsive design */
+/* Responsive adjustments for screens above 768px */
+@media (max-width: 1200px) and (min-width: 769px) {
+    .auth-button-container {
+        max-width: 18%;
+        width: 18%;
+    }
+}
+
 @media (max-width: 768px) {
     .auth-button-container {
-        position: static;
-        margin: 20px auto;
-        text-align: center;
+        max-width: 200px;
+        width: 200px;
     }
     
     .auth-status-button {
-        min-width: 100px;
-        padding: 8px 16px;
-        font-size: 0.8rem;
+        min-width: auto;
     }
     
     .auth-modal-content {

@@ -5,10 +5,26 @@
 }
 
 .search-container {
-    max-width: 800px;
+    max-width: 70%;
     margin: 9vh auto 20px auto;
     padding: 0 20px;
     padding-bottom:100%;
+}
+
+/* Responsive adjustments for screens above 768px */
+@media (min-width: 769px) {
+    .search-container {
+        margin-left: calc(20% + 40px); /* 20% for history + 40px spacing */
+        margin-right: 20px;
+        max-width: calc(62% - 60px); /* Exactly 62% minus margins */
+    }
+}
+
+@media (max-width: 1200px) and (min-width: 769px) {
+    .search-container {
+        margin-left: calc(20% + 40px); /* 20% for history + 40px spacing */
+        max-width: calc(62% - 60px); /* Exactly 62% minus margins */
+    }
 }
 
 .search-wrapper {
@@ -316,6 +332,7 @@
     .search-container {
         padding: 0 12px;
         margin: 20px auto;
+        max-width: 100%;
     }
     
     .search-wrapper {
@@ -354,5 +371,32 @@
     .specification-input {
         padding: 8px 10px;
         font-size: 13px;
+    }
+}
+
+/* Additional responsive adjustments for very small screens */
+@media (max-width: 480px) {
+    .search-container {
+        margin: 10px auto;
+        padding: 0 8px;
+    }
+    
+    .search-wrapper {
+        border-radius: 16px;
+    }
+    
+    .search-input {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    
+    .search-button {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+    
+    .more-button {
+        font-size: 12px;
+        padding: 4px 8px;
     }
 }
